@@ -1,0 +1,8 @@
+{
+	"BuildId": "55116800",
+	"Modules": 
+	{
+		"MoverIntegrations": "UnrealEditor-MoverIntegrations.dll",
+		"MoverMassIntegration": "UnrealEditor-MoverMassIntegration.dll"
+	}
+}

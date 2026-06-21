@@ -1,0 +1,88 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "DefaultMovementSet/CharacterMoverComponent.h"
+
+#ifdef MOVER_CharacterMoverComponent_generated_h
+#error "CharacterMoverComponent.generated.h already included, missing '#pragma once' in CharacterMoverComponent.h"
+#endif
+#define MOVER_CharacterMoverComponent_generated_h
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ReflectedTypeAccessors.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+enum class EStanceMode : uint8;
+struct FMoverAuxStateContext;
+struct FMoverInputCmdContext;
+struct FMoverSyncState;
+struct FMoverTimeStep;
+
+// ********** Begin Class UCharacterMoverComponent *************************************************
+#define FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_29_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execOnMoverPostFinalize); \
+	DECLARE_FUNCTION(execOnMoverPreSimulationTick); \
+	DECLARE_FUNCTION(execGetCrouchIntent); \
+	DECLARE_FUNCTION(execUnCrouch); \
+	DECLARE_FUNCTION(execCrouch); \
+	DECLARE_FUNCTION(execCanCrouch); \
+	DECLARE_FUNCTION(execJump); \
+	DECLARE_FUNCTION(execCanActorJump); \
+	DECLARE_FUNCTION(execIsSlopeSliding); \
+	DECLARE_FUNCTION(execIsSwimming); \
+	DECLARE_FUNCTION(execIsOnGround); \
+	DECLARE_FUNCTION(execIsAirborne); \
+	DECLARE_FUNCTION(execIsFalling); \
+	DECLARE_FUNCTION(execIsFlying); \
+	DECLARE_FUNCTION(execIsCrouching); \
+	DECLARE_FUNCTION(execSetHandleStanceChanges); \
+	DECLARE_FUNCTION(execGetHandleStanceChanges); \
+	DECLARE_FUNCTION(execSetHandleJump); \
+	DECLARE_FUNCTION(execGetHandleJump);
+
+
+struct Z_Construct_UClass_UCharacterMoverComponent_Statics;
+MOVER_API UClass* Z_Construct_UClass_UCharacterMoverComponent(ETypeConstructPhase);
+
+#define FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_29_INCLASS_NO_PURE_DECLS \
+private: \
+	friend struct ::Z_Construct_UClass_UCharacterMoverComponent_Statics; \
+	friend MOVER_API UClass* ::Z_Construct_UClass_UCharacterMoverComponent(ETypeConstructPhase); \
+public: \
+	DECLARE_CLASS2(UCharacterMoverComponent, UMoverComponent, COMPILED_IN_FLAGS(0 | CLASS_Config), CASTCLASS_None, TEXT("/Script/Mover"), Z_Construct_UClass_UCharacterMoverComponent) \
+	DECLARE_SERIALIZER(UCharacterMoverComponent)
+
+
+#define FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_29_ENHANCED_CONSTRUCTORS \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UCharacterMoverComponent(UCharacterMoverComponent&&) = delete; \
+	UCharacterMoverComponent(const UCharacterMoverComponent&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(MOVER_API, UCharacterMoverComponent); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UCharacterMoverComponent); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UCharacterMoverComponent) \
+	MOVER_API virtual ~UCharacterMoverComponent();
+
+
+#define FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_26_PROLOG
+#define FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_29_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_29_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_29_INCLASS_NO_PURE_DECLS \
+	FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h_29_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UCharacterMoverComponent;
+
+// ********** End Class UCharacterMoverComponent ***************************************************
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Engine_Plugins_Experimental_Mover_Source_Mover_Public_DefaultMovementSet_CharacterMoverComponent_h
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
